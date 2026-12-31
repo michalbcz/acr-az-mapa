@@ -2501,6 +2501,26 @@ LOCATION:Praha
 X-ACR-ORGANIZER:Univerzita obrany
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-28e758b072d5@mapa-acr-az.vercel.app
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Odolena Voda: Den otevřených dveří Střední školy letecké a 
+ výpočetní techniky
+DESCRIPTION:Den otevřených dveří střední školy uvedený mezi náboro
+ vými akcemi Armády ČR.\nPořadatel: Střední škola letecké a výpoč
+ etní techniky Odolena Voda\nZdroj: https://doarmady.mo.gov.cz/deje-se/nab
+ orove-akce\nPřehled: https://mapa-acr-az.vercel.app/#cat-events
+URL:https://doarmady.mo.gov.cz/deje-se/naborove-akce
+CATEGORIES:výběrové řízení/nábor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Odolena Voda\, Střední škola letecké a výpočetní techniky
+X-ACR-ORGANIZER:Střední škola letecké a výpočetní techniky Odolena V
+ oda
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1ef15c5714dc@mapa-acr-az.vercel.app
 DTSTAMP:20261023T000000Z
 LAST-MODIFIED:20261023T000000Z
@@ -2585,6 +2605,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Pilotů 217/12\, Praha 6 – Ruzyně
 X-ACR-ORGANIZER:Univerzita obrany
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-992a5a423ae4@mapa-acr-az.vercel.app
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Kariérní jarmark VOŠ a SPŠE Plzeň
+DESCRIPTION:Kariérní jarmark uvedený mezi náborovými akcemi Armády Č
+ R.\nPořadatel: VOŠ a SPŠE Plzeň\nZdroj: https://doarmady.mo.gov.cz/dej
+ e-se/naborove-akce\nPřehled: https://mapa-acr-az.vercel.app/#cat-events
+URL:https://doarmady.mo.gov.cz/deje-se/naborove-akce
+CATEGORIES:výběrové řízení/nábor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Plzeň\, VOŠ a SPŠE Plzeň
+X-ACR-ORGANIZER:VOŠ a SPŠE Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4334520e4684@mapa-acr-az.vercel.app

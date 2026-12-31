@@ -2165,6 +2165,23 @@
   "updated": "2026-11-18"
  },
  {
+  "id": "ev-28e758b072d5",
+  "title": "Odolena Voda: Den otevřených dveří Střední školy letecké a výpočetní techniky",
+  "type": "výběrové řízení/nábor",
+  "start": "2027-02-04",
+  "end": "2027-02-04",
+  "all_day": true,
+  "location": "Odolena Voda, Střední škola letecké a výpočetní techniky",
+  "organizer": "Střední škola letecké a výpočetní techniky Odolena Voda",
+  "description": "Den otevřených dveří střední školy uvedený mezi náborovými akcemi Armády ČR.",
+  "source_url": "https://doarmady.mo.gov.cz/deje-se/naborove-akce",
+  "channel": null,
+  "confidence": "potvrzeno",
+  "date_precision": "day",
+  "first_seen": "2026-12-31",
+  "updated": "2026-12-31"
+ },
+ {
   "id": "ev-1ef15c5714dc",
   "title": "Den otevřených dveří FVT a FVL Univerzity obrany (Brno)",
   "type": "výběrové řízení/nábor",
@@ -2231,6 +2248,23 @@
   "date_precision": "day",
   "first_seen": "2026-10-21",
   "updated": "2026-10-21"
+ },
+ {
+  "id": "ev-992a5a423ae4",
+  "title": "Kariérní jarmark VOŠ a SPŠE Plzeň",
+  "type": "výběrové řízení/nábor",
+  "start": "2027-02-18",
+  "end": "2027-02-18",
+  "all_day": true,
+  "location": "Plzeň, VOŠ a SPŠE Plzeň",
+  "organizer": "VOŠ a SPŠE Plzeň",
+  "description": "Kariérní jarmark uvedený mezi náborovými akcemi Armády ČR.",
+  "source_url": "https://doarmady.mo.gov.cz/deje-se/naborove-akce",
+  "channel": null,
+  "confidence": "potvrzeno",
+  "date_precision": "day",
+  "first_seen": "2026-12-31",
+  "updated": "2026-12-31"
  },
  {
   "id": "ev-4334520e4684",
